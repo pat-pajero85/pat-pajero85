@@ -10,7 +10,7 @@ Formé à la Wild Code School (Concepteur Développeur en IA et Analyse Big Data
 
 | Projet | La question | Outils |
 |---|---|---|
-| [Assistant SQL](https://github.com/pat-pajero85/ASSISTANT_SQL_DATA) · [démo](https://assistant-sql-patrick.streamlit.app/) | Peut-on interroger des données en français, sans écrire de SQL ? 100 % de réponses justes sur 31 questions de test. | Python, SQL, IA générative (Gemini), Streamlit |
+| [Assistant SQL](https://github.com/pat-pajero85/ASSISTANT_SQL_DATA) · [démo](https://assistant-sql-patrick.streamlit.app/) | Peut-on interroger des données en français, sans écrire de SQL ? 100 % de réponses justes sur 33 questions de test. | Python, SQL, IA générative (Gemini), Streamlit |
 | [Valeur verte des logements](https://github.com/pat-pajero85/VALEUR_VERTE_PDL) | Un logement bien classé au DPE se vend-il plus cher ? Une maison G se vend 19,5 % moins cher qu'une maison D. | Python, SQLite, statsmodels, Power BI |
 | [Observatoire de l'emploi data](https://github.com/pat-pajero85/observatoire-emploi-data) | Où sont les offres data en Pays de la Loire, et vers quels postes se tourner ? | Python, API France Travail, Power BI |
 | [Offre de transport](https://github.com/pat-pajero85/projet-final-patrick) | Où l'offre de transport collectif est-elle la plus faible ? | Python, SQL, FastAPI, scikit-learn, Power BI |
